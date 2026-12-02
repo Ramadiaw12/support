@@ -36,7 +36,7 @@ Construit dans le cadre d'une formation IT !
 
 ## 👤 Auteur
 
-Construit par **SuperRama**, étudiant en dernière année d'ingénierie.
+Construit par **SuperRama**, 
 
 ---
 
