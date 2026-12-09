@@ -43,3 +43,11 @@ Construit par **SuperRama**,
 ## 📄 Licence
 
 Projet personnel / pédagogique — libre d'utilisation et d'adaptation.
+
+
+
+cd backend
+source .venv/bin/activate
+uvicorn app.main:app --reload --port 8000
+
+pnpm dev
